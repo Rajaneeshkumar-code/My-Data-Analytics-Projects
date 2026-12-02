@@ -60,12 +60,12 @@ My-Data-Analytics-Projects/
 
 | # | Project | Category | Tools | Key Focus |
 |---|---------|----------|-------|-----------|
-| 1 | Heart Disease Prediction,Hotel Booking Analysis,Google Play Store Analysis| EDA | Python, Pandas, Matplotlib, Seaborn | Data cleaning, patterns, outliers |
-| 2 | _Project name_ | Excel | Excel, Pivot Tables, Charts | Summary analysis and dashboard |
-| 3 | _Project name_ | Power BI | Power BI, DAX | KPI dashboard |
-| 4 | _Project name_ | SQL | SQL (MySQL / PostgreSQL / SQL Server) | Joins, aggregations, window functions |
-| 5 | _Project name_ | Looker Studio | Google Looker Studio | Shareable web report |
-| 6 | _Project name_ | Tableau | Tableau | Interactive visual story |
+| 1 | Heart Disease Prediction, Hotel Booking Analysis, Google Play Store Analysis| EDA | Python, Pandas, Matplotlib, Seaborn | Data cleaning, patterns, outliers |
+| 2 | Porter Analysis, Customer Churn Prediction | Excel | Excel, Pivot Tables, Charts | Summary analysis and dashboard |
+| 3 | Google Play Store Analysis | Power BI | Power BI, DAX | KPI dashboard |
+| 4 | Banking Finance, HR,Shop Solo ,Supply Stretch, logistic guided | SQL | SQL(Google BigQuery), Google Cloud Platform | Joins, aggregations, window functions |
+| 5 | HR Data Analysis  | Looker Studio | Google Looker Studio | Shareable web report |
+| 6 | Google Play Store Analysis | Tableau | Tableau | Interactive visual story |
 
 ---
 
