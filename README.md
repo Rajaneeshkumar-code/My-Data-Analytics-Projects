@@ -60,8 +60,7 @@ My-Data-Analytics-Projects/
 
 | # | Project | Category | Tools | Key Focus |
 |---|---------|----------|-------|-----------|
-| 1 | Heart Disease Prediction,Hotel Booking Analysis,Google Play Store Analysis
- | EDA | Python, Pandas, Matplotlib, Seaborn | Data cleaning, patterns, outliers |
+| 1 | Heart Disease Prediction,Hotel Booking Analysis,Google Play Store Analysis| EDA | Python, Pandas, Matplotlib, Seaborn | Data cleaning, patterns, outliers |
 | 2 | _Project name_ | Excel | Excel, Pivot Tables, Charts | Summary analysis and dashboard |
 | 3 | _Project name_ | Power BI | Power BI, DAX | KPI dashboard |
 | 4 | _Project name_ | SQL | SQL (MySQL / PostgreSQL / SQL Server) | Joins, aggregations, window functions |
