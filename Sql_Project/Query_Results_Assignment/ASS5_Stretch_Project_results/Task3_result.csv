@@ -1,0 +1,8 @@
+supplier_name,received_orders,open_orders,on_time_pct,in_full_pct,otif_pct,avg_days_late,quartile
+CoreTech Supplies,76,5,43.4,55.3,26.3,3.1,1
+GlobalParts,98,7,27.6,52.0,21.4,3.7,1
+FastFab,50,2,36.0,48.0,16.0,3.1,2
+Delta Polymers,136,8,25.0,50.7,14.7,3.6,2
+Apex Components,30,2,23.3,53.3,13.3,4.4,3
+Horizon Plastics,83,8,19.3,60.2,10.8,4.4,3
+Bharat Metals,93,2,17.2,37.6,6.5,5.2,4

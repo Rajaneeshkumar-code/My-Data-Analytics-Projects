@@ -1,0 +1,16 @@
+medium,device,sessions,cart_rate_pct,checkout_of_cart_pct,purchase_of_checkout_pct,overall_conversion_pct
+influencer,Desktop,371,38.81,54.17,70.51,14.82
+email,Desktop,412,34.95,59.72,70.93,14.81
+email,Mobile,744,31.45,56.41,75.0,13.31
+cpc,Desktop,893,35.72,59.25,61.38,12.99
+referral,Mobile,602,32.23,59.28,64.35,12.29
+organic,Tablet,181,34.25,56.45,62.86,12.15
+referral,Desktop,308,35.06,60.19,56.92,12.01
+organic,Desktop,1157,36.21,56.09,58.3,11.84
+organic,Mobile,2247,31.51,56.78,62.19,11.13
+cpc,Tablet,101,35.64,58.33,52.38,10.89
+cpc,Mobile,1638,32.23,56.82,58.33,10.68
+paid_social,Desktop,829,34.62,54.7,56.05,10.62
+paid_social,Mobile,1527,32.94,54.08,50.74,9.04
+influencer,Mobile,710,31.83,48.67,57.27,8.87
+paid_social,Tablet,126,32.54,46.34,47.37,7.14

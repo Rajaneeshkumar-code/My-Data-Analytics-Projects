@@ -1,0 +1,17 @@
+customer_id,full_name,city,kyc_status,joined_date
+241,Kabir Bose,Delhi,Expired,2020-10-08
+145,Ananya Mehta,Mumbai,Expired,2020-10-10
+319,Karan Khan,Mumbai,Pending,2021-01-20
+165,Karan Shah,Mumbai,Pending,2021-01-26
+192,Nisha Shah,Mumbai,Pending,2021-02-22
+237,Riya Singh,Delhi,Pending,2021-03-13
+199,Karan Iyer,Delhi,Pending,2021-04-19
+387,Nikhil Kulkarni,Delhi,Expired,2021-05-18
+278,Vivaan Shah,Delhi,Pending,2021-09-10
+368,Ananya Nair,Delhi,Pending,2022-05-06
+156,Divya Verma,Delhi,Pending,2023-07-08
+382,Meera Gupta,Delhi,Pending,2023-10-11
+473,Meera Pillai,Delhi,Pending,2024-03-22
+138,Imran Khan,Mumbai,Expired,2024-05-27
+56,Anjali Malhotra,Mumbai,Pending,2024-08-30
+258,Varun Gupta,Delhi,Pending,2024-10-20

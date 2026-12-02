@@ -1,0 +1,19 @@
+category,product_rank,product_name,net_revenue,pct_of_category
+Beauty,1,Shampoo,426242.25,22.8
+Beauty,2,Perfume,331287.75,17.7
+Beauty,3,Face Wash,250156.4,13.4
+Electronics,1,Charger,548363.9,27.1
+Electronics,2,Keyboard,341986.2,16.9
+Electronics,3,USB Hub,229770.0,11.4
+Fashion,1,Jeans,557151.2,23.2
+Fashion,2,T-Shirt,358368.6,15.0
+Fashion,3,Socks,307581.05,12.8
+Fitness,1,Gym Gloves,357536.4,17.4
+Fitness,2,Dumbbells,352840.95,17.1
+Fitness,3,Jump Mat,259891.85,12.6
+Grocery,1,Coffee Beans,247923.9,16.1
+Grocery,2,Olive Oil,182796.3,11.9
+Grocery,3,Trail Mix,181980.0,11.8
+Home,1,Desk Lamp,446395.2,18.5
+Home,2,Plant Pot,372936.0,15.4
+Home,3,Bedsheet,286569.5,11.9

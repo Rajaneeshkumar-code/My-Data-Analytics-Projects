@@ -1,0 +1,14 @@
+customer_id,full_name,late_payments,loans_affected,has_defaulted_loan
+219,Manish Kulkarni,9,1,Yes
+331,Zoya Menon,6,1,Yes
+236,Imran Gupta,5,1,Yes
+353,Simran Pillai,5,1,Yes
+104,Sara Verma,4,1,Yes
+240,Nisha Sharma,4,1,Yes
+477,Tara Das,4,1,No
+33,Ishaan Patel,3,1,No
+91,Rohan Khan,3,1,Yes
+133,Divya Kulkarni,3,1,Yes
+296,Arjun Menon,3,1,No
+352,Rohan Mehta,3,1,No
+453,Vikram Reddy,3,1,Yes

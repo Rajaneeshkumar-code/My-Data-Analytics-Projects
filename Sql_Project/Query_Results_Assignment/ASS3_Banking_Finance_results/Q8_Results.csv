@@ -1,0 +1,5 @@
+loan_type,payments_due,late_or_missed,late_pct
+Personal,1329,171,12.9
+Auto,1276,128,10.0
+Education,310,31,10.0
+Home,840,75,8.9
