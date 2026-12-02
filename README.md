@@ -143,6 +143,18 @@ Key Findings
 
 **Tools:** Microsoft Excel
 
+### Workbook : Basic_Customer-churn-prediction-2020.xlsx & Medium_Customer-churn-prediction-2020.xlsx
+
+- Business Problem : Reduce telecom customer churn and revenue loss
+
+- key insights: International plans, high charges, and customer service complaints drive churn; voicemail plans improve retention; Area 415 shows highest churn; estimated churn revenue loss = 54,741.53.
+
+### Workbook: Porter.xlsx
+
+- Business Problem: Improve delivery operations and customer experience
+
+- key insights: Market 2 drives highest demand; weekends are peak periods; Italian stores have longest delivery times; only 13.14% orders delivered within 30 minutes; Protocol 7 is most efficient.
+
 <!-- TODO: List each workbook, what business problem it addresses, and key insights. -->
 
 ---
