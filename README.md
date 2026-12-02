@@ -86,19 +86,48 @@ My-Data-Analytics-Projects/
 **Tools:** Python, Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook
 
 <!-- TODO: For each EDA project add: dataset name/source, the main questions asked, and 2-3 key findings. -->
-📱 Google Play Store EDA
-# Dataset: Google Play Store Dataset
-# Source: Kaggle
-
+## 📱 Google Play Store EDA
+### Dataset: Google Play Store Dataset
+### Source: Kaggle
 Main Questions Asked
 - What categories contain the highest number of apps?
 - How do app ratings vary across categories?
 - What is the relationship between app installs, reviews, and ratings?
+  
 Key Findings
 - Family and Game categories contained the largest number of applications.
 - Most apps received ratings between 4.0 and 4.5, indicating generally positive user feedback.
 - Apps with higher install counts typically had more reviews, showing strong user engagement.
 ---
+## ❤️ Heart Disease EDA
+
+### Dataset: Heart Disease Dataset
+### Source: Kaggle
+
+Main Questions Asked
+- Which factors are most associated with heart disease?
+- How do age and gender influence heart disease prevalence?
+- What is the relationship between cholesterol, blood pressure, and heart disease?
+- Which patient characteristics indicate higher risk?
+  
+Key Findings
+- Heart disease was more prevalent among older individuals.
+- Certain health indicators, such as higher blood pressure and abnormal cholesterol levels, showed strong associations with heart disease.
+- Male patients exhibited a higher occurrence of heart disease compared to female patients in the dataset.
+## 🏨 Hotel Booking EDA
+
+### Dataset: Hotel Booking Dataset
+### Source: Kaggle
+
+### Main Questions Asked
+- What factors influence hotel booking cancellations?
+- How do booking patterns vary across customer types and seasons?
+- Which market segments generate the most bookings?
+- What are the differences between City Hotels and Resort Hotels?
+Key Findings
+- A significant portion of bookings were cancelled before check-in.
+- City Hotels received more bookings than Resort Hotels.
+- Online travel agencies contributed a large share of total reservations.
 
 ### 2️⃣ Excel
 
