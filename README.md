@@ -245,7 +245,7 @@ This is a personal learning portfolio, but suggestions are welcome. If you spot 
 - GitHub: [@Rajaneeshkumar-code](https://github.com/Rajaneeshkumar-code)
 - LinkedIn:https://www.linkedin.com/in/rajaneeshkumarray/ <!-- TODO: add link -->
 - Email: rajaneeshkumarbgp@gmail.com<!-- TODO: add email -->
-- Portfolio / Tableau Public: https://github.com/Rajaneeshkumar-code/My-_Portfolio/blob/main/index.html <!-- TODO: add link -->
+- Portfolio / Tableau Public:https://rajaneeshkumar-code.github.io/My-_Portfolio/ <!-- TODO: add link -->
 
 ---
 
