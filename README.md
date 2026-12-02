@@ -124,6 +124,7 @@ Key Findings
 - How do booking patterns vary across customer types and seasons?
 - Which market segments generate the most bookings?
 - What are the differences between City Hotels and Resort Hotels?
+
 Key Findings
 - A significant portion of bookings were cancelled before check-in.
 - City Hotels received more bookings than Resort Hotels.
