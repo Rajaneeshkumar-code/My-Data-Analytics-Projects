@@ -31,6 +31,7 @@ A portfolio of hands-on data analytics projects covering the full workflow: clea
 
 This repository documents my learning and practical work in data analytics. The goal of each project is to take a raw dataset, ask meaningful business questions, and turn the answers into clear insights and visuals that support decision-making.
 
+I am working towards becoming a data analyst role so that I can solve practical problems using data.
 <!-- TODO: Add 1-2 sentences about your background or what you're aiming for (e.g., "I'm building toward a Data Analyst role in ..."). -->
 
 ---
@@ -85,7 +86,18 @@ My-Data-Analytics-Projects/
 **Tools:** Python, Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook
 
 <!-- TODO: For each EDA project add: dataset name/source, the main questions asked, and 2-3 key findings. -->
+📱 Google Play Store EDA
+# Dataset: Google Play Store Dataset
+# Source: Kaggle
 
+Main Questions Asked
+- What categories contain the highest number of apps?
+- How do app ratings vary across categories?
+- What is the relationship between app installs, reviews, and ratings?
+Key Findings
+- Family and Game categories contained the largest number of applications.
+- Most apps received ratings between 4.0 and 4.5, indicating generally positive user feedback.
+- Apps with higher install counts typically had more reviews, showing strong user engagement.
 ---
 
 ### 2️⃣ Excel
