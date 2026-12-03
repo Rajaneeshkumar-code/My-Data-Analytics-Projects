@@ -68,6 +68,15 @@ My-Data-Analytics-Projects/
 | 5 | HR Data Analysis  | Looker Studio | Google Looker Studio | Shareable web report |
 | 6 | Google Play Store Analysis | Tableau | Tableau | Interactive visual story |
 
+## Projects
+ 
+- [SQL Projects](./Sql_Project)
+- [Power BI Projects](./PowerBI_project)
+- [Tableau Projects](./Tableau_project)
+- [Excel Projects](./Excel_Project)
+- [Python EDA Projects](./EDA_Project)
+- [Google Looker Studio Projects](./Google_looker_studio_Project)
+
 ---
 
 ## 📁 Project Details
