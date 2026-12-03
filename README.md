@@ -97,7 +97,7 @@ My-Data-Analytics-Projects/
 <!-- TODO: For each EDA project add: dataset name/source, the main questions asked, and 2-3 key findings. -->
 ## 📱 Google Play Store EDA
 ### Dataset: Google Play Store Dataset
-### Source: Kaggle
+### Source: https://www.kaggle.com/datasets/lava18/google-play-store-apps?select=googleplaystore.csv
 Main Questions Asked
 - What categories contain the highest number of apps?
 - How do app ratings vary across categories?
@@ -111,7 +111,7 @@ Key Findings
 ## ❤️ Heart Disease EDA
 
 ### Dataset: Heart Disease Dataset
-### Source: Kaggle
+### Source: https://www.kaggle.com/datasets/johnsmith88/heart-disease-dataset
 
 Main Questions Asked
 - Which factors are most associated with heart disease?
@@ -126,7 +126,7 @@ Key Findings
 ## 🏨 Hotel Booking EDA
 
 ### Dataset: Hotel Booking Dataset
-### Source: Kaggle
+### Source: https://www.kaggle.com/datasets/jessemostipak/hotel-booking-demand
 
 ### Main Questions Asked
 - What factors influence hotel booking cancellations?
