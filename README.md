@@ -143,13 +143,13 @@ Key Findings
 
 **Tools:** Microsoft Excel
 
-### Workbook : Basic_Customer-churn-prediction-2020.xlsx & Medium_Customer-churn-prediction-2020.xlsx
+### 🏃‍♂️ Workbook : Basic_Customer-churn-prediction-2020.xlsx & Medium_Customer-churn-prediction-2020.xlsx
 
 - Business Problem : Reduce telecom customer churn and revenue loss
 
 - key insights: International plans, high charges, and customer service complaints drive churn; voicemail plans improve retention; Area 415 shows highest churn; estimated churn revenue loss = 54,741.53.
 
-### Workbook: Porter.xlsx
+### ![Porter Dataset](https://shields.io)  Workbook: Porter.xlsx
 
 - Business Problem: Improve delivery operations and customer experience
 
@@ -173,6 +173,10 @@ Key Findings
 **Tools:** Power BI Desktop, DAX, Power Query
 
 <!-- TODO: Add dashboard screenshots, e.g. ![Dashboard](Power%20BI/images/dashboard.png) -->
+## Advanced Dashboard
+![Basic Dashboard](PowerBI_project/Screenshot_Dashboard/PowerBI_DashBoard.png)
+![Medium Dashboard](PowerBI_project/Screenshot_Dashboard/MediumPowerBIDashboard.png)
+![Advanced Dashboard](PowerBI_project/Screenshot_Dashboard/Advanced_Dashboard.png)
 
 ---
 
@@ -190,7 +194,18 @@ Key Findings
 **Tools:** SQL (Google BigQuery), Google Cloud Platform (GCP))
 
 <!-- TODO: Summarize the database/schema used and a few example questions your queries answer. -->
-
+## 📊 HR Database Overview
+- This project uses a Human Resources (HR) database built in Google BigQuery. The schema contains employee-related data, including employee details, departments, job - roles, leave records, and performance reviews. The assignments and projects focus on practicing SQL fundamentals and analytical querying techniques using realistic - business scenarios.
+### Example Questions Answered
+- Which employees belong to a specific department?
+- How many employees work in each department?
+- Which employees have taken leave during a given period?
+- What is the average performance rating by department?
+- Which employees have job titles matching a specific pattern?
+- How can employee, department, and job information be combined using joins?
+- Which departments meet certain aggregate performance or employee-count criteria?
+- How can views and subqueries be used to simplify HR reporting and analysis?
+  
 ---
 
 ### 5️⃣ Google Looker Studio
