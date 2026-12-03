@@ -75,7 +75,7 @@ My-Data-Analytics-Projects/
 - [Tableau Projects](./Tableau_project)
 - [Excel Projects](./Excel_Project)
 - [Python EDA Projects](./EDA_Project)
-- [Google Looker Studio Projects](./Google_looker_studio_Project)
+- [Google Looker Studio Projects](./Google_looker_stdio_Project)
 
 ---
 
