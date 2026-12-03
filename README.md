@@ -149,7 +149,7 @@ Key Findings
 
 - key insights: International plans, high charges, and customer service complaints drive churn; voicemail plans improve retention; Area 415 shows highest churn; estimated churn revenue loss = 54,741.53.
 
-### ![Porter Dataset](https://shields.io)  Workbook: Porter.xlsx
+### 🚚 Workbook: Porter.xlsx
 
 - Business Problem: Improve delivery operations and customer experience
 
