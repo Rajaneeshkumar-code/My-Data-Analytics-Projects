@@ -7,5 +7,5 @@ This folder contains Excel-based analysis and dashboard projects.
 - Data Cleaning
 - Dashboarding
 - Advanced Formulas
-- Tools
+### Tools
 - Microsoft Excel
