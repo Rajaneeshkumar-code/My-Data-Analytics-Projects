@@ -182,9 +182,11 @@ Key Findings
 **Tools:** Power BI Desktop, DAX, Power Query
 
 <!-- TODO: Add dashboard screenshots, e.g. ![Dashboard](Power%20BI/images/dashboard.png) -->
-## Advanced Dashboard
+## Basic Dashboard
 ![Basic Dashboard](PowerBI_project/Screenshot_Dashboard/PowerBI_DashBoard.png)
+## Medium Dashboard
 ![Medium Dashboard](PowerBI_project/Screenshot_Dashboard/MediumPowerBIDashboard.png)
+## Advanced Dashboard
 ![Advanced Dashboard](PowerBI_project/Screenshot_Dashboard/Advanced_Dashboard.png)
 
 ---
