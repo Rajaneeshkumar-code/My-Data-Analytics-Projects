@@ -59,7 +59,7 @@ My-Data-Analytics-Projects/
 | 3 | Google Play Store Analysis, Hospital Administration Analysis | Power BI | Power BI, DAX | KPI dashboard |
 | 4 | Banking Finance, HR, Shop Solo, Supply Stretch, logistic guided | SQL | SQL (Google BigQuery), Google Cloud Platform | Joins, aggregations, window functions |
 | 5 | HR Data Analysis | Looker Studio | Google Looker Studio | Shareable web report |
-| 6 | Google Play Store Analysis | Tableau | Tableau | Interactive visual story |
+| 6 | Google Play Store Analysis, HR Data Analysis | Tableau | Tableau | Interactive visual story |
 
 ## Projects
 
