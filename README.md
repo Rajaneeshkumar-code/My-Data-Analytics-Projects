@@ -49,7 +49,7 @@ My-Data-Analytics-Projects/
 ```
 
 ---
-[My HackerRank Python Profile](https://www.hackerrank.com/rajaneeshkumar81)`
+[My HackerRank Python Profile](https://www.hackerrank.com/rajaneeshkumar81)
 
 ## 📋 Projects at a Glance
 
