@@ -49,6 +49,7 @@ My-Data-Analytics-Projects/
 ```
 
 ---
+[My HackerRank Python Profile](https://www.hackerrank.com/rajaneeshkumarb1)
 
 ## 📋 Projects at a Glance
 
@@ -56,10 +57,10 @@ My-Data-Analytics-Projects/
 |---|---|---|---|---|
 | 1 | Heart Disease Prediction, Hotel Booking Analysis, Google Play Store Analysis | EDA | Python, Pandas, Matplotlib, Seaborn | Data cleaning, patterns, outliers |
 | 2 | Porter Analysis, Customer Churn Prediction | Excel | Excel, Pivot Tables, Charts | Summary analysis and dashboard |
-| 3 | Google Play Store Analysis | Power BI | Power BI, DAX | KPI dashboard |
+| 3 | Google Play Store Analysis, Hospital Administration Analysis | Power BI | Power BI, DAX | KPI dashboard |
 | 4 | Banking Finance, HR, Shop Solo, Supply Stretch, logistic guided | SQL | SQL (Google BigQuery), Google Cloud Platform | Joins, aggregations, window functions |
 | 5 | HR Data Analysis | Looker Studio | Google Looker Studio | Shareable web report |
-| 6 | Google Play Store Analysis | Tableau | Tableau | Interactive visual story |
+| 6 | Google Play Store Analysis, HR Data Analysis | Tableau | Tableau | Interactive visual story |
 
 ## Projects
 
@@ -182,6 +183,16 @@ My-Data-Analytics-Projects/
 ## Advanced Dashboard
 ![Advanced Dashboard](PowerBI_project/Screenshot_Dashboard/Advanced_Dashboard.png)
 
+## Hospital Administration Analysis
+## Basic Dashboard
+![Basic Dashboard](PowerBI_project/Hospital_Administration_Screenshot/Dashboard_Hospital_Administration.png)
+
+## Medium Dashboard
+![Medium Dashboard](PowerBI_project/Hospital_Administration_Screenshot/Medium_HA_Dashboard.png)
+
+## Advanced Dashboard
+![Advanced Dashboard](PowerBI_project/Hospital_Administration_Screenshot/Advance_Dashboard_HA.png)
+
 ### 4️⃣ SQL
 
 **What's here:** SQL scripts that answer business questions directly from relational databases.
@@ -261,8 +272,17 @@ The analysis provides actionable recommendations to improve employee engagement 
 - Dashboard actions and storytelling
 
 **Tools:** Tableau Public / Tableau Desktop
+## Google Play Store Analysis
+**Live dashboard:** https://public.tableau.com/views/Book2_17946453786880/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+## Medium
+**Live dashboard:** https://public.tableau.com/views/GooglePlayStote_Medium/AdvancedDashboard?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
 
-**Live dashboard:** https://public.tableau.com/app/profile/rajaneesh.kumar3792/vizzes
+## HR Data Analysis
+## Basic
+**Live dashboard:** https://public.tableau.com/views/HR_DATA_17968958579140/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+## Medium
+**Live dashboard:**
+https://public.tableau.com/views/MediumHRData/Dashboard2?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
 
 ---
 
