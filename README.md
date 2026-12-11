@@ -282,7 +282,7 @@ The analysis provides actionable recommendations to improve employee engagement 
 **Live dashboard:** https://public.tableau.com/views/HR_DATA_17968958579140/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
 ## Medium
 **Live dashboard:**
-https://public.tableau.com/views/MediumHRData/Dashboard2?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+https://public.tableau.com/views/MediumHRData/Dashboard2?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
 ---
 
 ## 🛠️ Tools & Technologies
