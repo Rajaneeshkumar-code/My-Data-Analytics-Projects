@@ -59,7 +59,7 @@ My-Data-Analytics-Projects/
 | 2 | Porter Analysis, Customer Churn Prediction | Excel | Excel, Pivot Tables, Charts | Summary analysis and dashboard |
 | 3 | Google Play Store Analysis, Hospital Administration Analysis | Power BI | Power BI, DAX | KPI dashboard |
 | 4 | Banking Finance, HR, Shop Solo, Supply Stretch, logistic guided | SQL | SQL (Google BigQuery), Google Cloud Platform | Joins, aggregations, window functions |
-| 5 | HR Data Analysis | Looker Studio | Google Looker Studio | Shareable web report |
+| 5 | HR Data Analysis, Online Retail Sales Overview | Looker Studio | Google Looker Studio | Shareable web report |
 | 6 | Google Play Store Analysis, HR Data Analysis | Tableau | Tableau | Interactive visual story |
 
 ## Projects
@@ -259,6 +259,10 @@ This project analyzes HR data to uncover insights about workforce dynamics, empl
 #### Conclusion
 
 The analysis provides actionable recommendations to improve employee engagement and retention strategies.
+## Online Retail Sales Overview
+### Live Report: https://datastudio.google.com/reporting/84ce5664-32c4-4514-bda8-5f2f763267c4
+
+--
 
 ### 6️⃣ Tableau
 
