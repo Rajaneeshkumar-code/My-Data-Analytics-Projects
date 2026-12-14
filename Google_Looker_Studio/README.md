@@ -8,6 +8,8 @@ This folder contains two dashboard projects built with Google Looker Studio: an 
 
 Explores workforce composition and employee outcomes to support people-related decisions, including understanding employee attrition and differences across departments and tenure.
 
+**Live report:** https://datastudio.google.com/reporting/aeb983cd-5c82-40e5-91d5-51284f1dbefe
+
 | Asset | Description |
 |---|---|
 | [`HR Analytics Final Dataset.xlsx`](./HR%20Data%20Analysis/HR%20Analytics%20Final%20Dataset.xlsx) | HR analysis dataset used as the report source. |
@@ -19,6 +21,8 @@ Areas covered include employee attrition, departmental headcount, average tenure
 ### Online Retail Analysis
 
 Examines online retail data to summarize sales and business performance and make patterns in the retail dataset easier to explore through visual reporting.
+
+**Live report:** https://datastudio.google.com/reporting/84ce5664-32c4-4514-bda8-5f2f763267c4
 
 | Asset | Description |
 |---|---|
@@ -45,7 +49,7 @@ Google_Looker_Studio/
 
 - Open the PDF files with any PDF reader to view the dashboard exports and supporting reports.
 - Open the Excel workbooks with Microsoft Excel, LibreOffice Calc, or a compatible spreadsheet application to inspect the datasets.
-- The PDFs are static exports; they do not provide the interactive filters or drill-down behavior of a live Looker Studio report. Live report links are not included here.
+- The PDFs are static exports; they do not provide the interactive filters or drill-down behavior of a live Looker Studio report.
 
 To recreate or reconnect a report in Looker Studio, upload or place the relevant workbook in Google Drive, connect it as a data source, and configure the report charts and controls against the available fields. You may need to update field types, calculated fields, and date or currency settings when reconnecting the data source.
 
