@@ -1,0 +1,3 @@
+# Exclude large Online Retail datasets
+Google_Looker_Studio/Online Retail Analysis/Online_Retail_Combined.csv
+Google_Looker_Studio/Online Retail Analysis/Online_Retail_II_Dashboard.csv
