@@ -49,7 +49,7 @@ The Google Play Store project explores app-marketplace data and presents busines
 
 | Basic dashboard | Medium dashboard | Advanced dashboard |
 |---|---|---|
-| ![Google Play Store basic dashboard](./Screenshot_Dashboard/PowerBI_DashBoard.png) | ![Google Play Store medium dashboard](./Screenshot_Dashboard/MediumPowerBIDashboard.png) | ![Google Play Store advanced dashboard](./Screenshot_Dashboard/Advanced_Dashboard.png) |
+| ![Google Play Store basic dashboard](./Screenshot_Dashboard/BasicPowerBI_DashBoard.png) | ![Google Play Store medium dashboard](./Screenshot_Dashboard/MediumPowerBIDashboard.png) | ![Google Play Store advanced dashboard](./Screenshot_Dashboard/Advanced_Dashboard.png) |
 
 ## Open and explore
 
