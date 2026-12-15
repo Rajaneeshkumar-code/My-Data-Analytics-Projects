@@ -175,7 +175,7 @@ My-Data-Analytics-Projects/
 **Tools:** Power BI Desktop, DAX, Power Query
 
 ## Basic Dashboard
-![Basic Dashboard](PowerBI_project/Screenshot_Dashboard/PowerBI_DashBoard.png)
+![Basic Dashboard](PowerBI_project/Screenshot_Dashboard/BasicPowerBI_DashBoard.png)
 
 ## Medium Dashboard
 ![Medium Dashboard](PowerBI_project/Screenshot_Dashboard/MediumPowerBIDashboard.png)
